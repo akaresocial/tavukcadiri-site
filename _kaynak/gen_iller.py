@@ -222,7 +222,7 @@ def il_page(rec, by_slug):
     graph = {"@context": "https://schema.org", "@graph": [
         {"@type": "Service", "name": "%s Tavuk Çadırı Kurulumu" % il,
          "serviceType": "Anahtar teslim tavuk çadırı (çadır kümes) üretim, nakliye ve kurulum",
-         "provider": {"@type": "Organization", "name": "Tavuk Çadırı", "url": SITE + "/", "telephone": "+90 552 666 36 06"},
+         "provider": {"@type": "Organization", "name": "Tavuk Çadırı", "url": SITE + "/", "telephone": "+90 501 535 67 66"},
          "areaServed": {"@type": "State", "name": il},
          "url": "%s/%s/" % (SITE, slug),
          "description": rec["meta_desc"],
